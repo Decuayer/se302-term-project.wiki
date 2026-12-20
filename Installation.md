@@ -14,25 +14,25 @@ Exam Scheduler is a single Windows program. It needs **no** Node.js, database, s
 
 ## Download
 
-Both files are attached to the **[latest release](https://github.com/Decuayer/se302-term-project/releases/latest)** (`v1.1.0`, 19.12.2026):
+Both files are attached to the **[latest release](https://github.com/Decuayer/se302-term-project/releases/latest)** (`v1.1.1`, 20.12.2026):
 
 | File                                                                                                                                             | Size    | Use                                                                                   |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ------------------------------------------------------------------------------------- |
-| [`Exam-Scheduler-Setup-1.1.0.exe`](https://github.com/Decuayer/se302-term-project/releases/download/v1.1.0/Exam-Scheduler-Setup-1.1.0.exe)       | ~123 MB | **Recommended.** Installs for the current user, with Start menu and desktop shortcuts |
-| [`Exam-Scheduler-1.1.0-portable.exe`](https://github.com/Decuayer/se302-term-project/releases/download/v1.1.0/Exam-Scheduler-1.1.0-portable.exe) | ~110 MB | Runs without installing, for example from a USB stick                                 |
+| [`Exam-Scheduler-Setup-1.1.1.exe`](https://github.com/Decuayer/se302-term-project/releases/download/v1.1.1/Exam-Scheduler-Setup-1.1.1.exe)       | ~123 MB | **Recommended.** Installs for the current user, with Start menu and desktop shortcuts |
+| [`Exam-Scheduler-1.1.1-portable.exe`](https://github.com/Decuayer/se302-term-project/releases/download/v1.1.1/Exam-Scheduler-1.1.1-portable.exe) | ~110 MB | Runs without installing, for example from a USB stick                                 |
 
 The release notes are in the [changelog](https://github.com/Decuayer/se302-term-project/blob/main/CHANGELOG.md).
 
 ## Install with the installer
 
-1. Double-click **`Exam-Scheduler-Setup-1.1.0.exe`**.
+1. Double-click **`Exam-Scheduler-Setup-1.1.1.exe`**.
 2. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway** (see [SmartScreen](#smartscreen) below).
 3. The installer runs in one click: there are no pages to go through. It installs for the current user only, so no administrator prompt appears.
 4. Exam Scheduler starts when the installation finishes. Later, open it from the **Start menu** or the **Exam Scheduler** shortcut on the desktop.
 
 ## Run the portable version
 
-1. Save **`Exam-Scheduler-1.1.0-portable.exe`** anywhere, for example in Documents or on a USB stick.
+1. Save **`Exam-Scheduler-1.1.1-portable.exe`** anywhere, for example in Documents or on a USB stick.
 2. Double-click it. The first start takes a few seconds longer, because the program unpacks itself.
 3. Nothing is installed; delete the file to remove it.
 

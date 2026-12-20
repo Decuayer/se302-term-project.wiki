@@ -24,9 +24,9 @@ links to main, because the Wiki is a separate repository; the screenshots live i
 </p>
 
 <p align="center">
-  <a href="https://github.com/Decuayer/se302-term-project/releases/download/v1.1.0/Exam-Scheduler-Setup-1.1.0.exe"><b>⬇ Download the installer (v1.1.0)</b></a>
+  <a href="https://github.com/Decuayer/se302-term-project/releases/download/v1.1.1/Exam-Scheduler-Setup-1.1.1.exe"><b>⬇ Download the installer (v1.1.1)</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Decuayer/se302-term-project/releases/download/v1.1.0/Exam-Scheduler-1.1.0-portable.exe">Portable .exe</a>
+  <a href="https://github.com/Decuayer/se302-term-project/releases/download/v1.1.1/Exam-Scheduler-1.1.1-portable.exe">Portable .exe</a>
   &nbsp;·&nbsp;
   <a href="Installation">Installation guide</a>
   &nbsp;·&nbsp;
@@ -68,7 +68,7 @@ Every screen is explained step by step in the **[User Guide](User-Guide)**.
 
 ## Get started in five steps
 
-1. **[Install](Installation)** `Exam-Scheduler-Setup-1.1.0.exe` and open **Exam Scheduler** (optionally follow the 7-step first-run tour).
+1. **[Install](Installation)** `Exam-Scheduler-Setup-1.1.1.exe` and open **Exam Scheduler** (optionally follow the 7-step first-run tour).
 2. Pick **TR** or **EN** at the bottom of the sidebar.
 3. Open **Import Data** (`Ctrl+O`) and add the four files. The [sample files](https://github.com/Decuayer/se302-term-project/tree/main/data) work out of the box.
 4. Choose the exam days and slots per day (default 5 × 4) and click **Generate Schedule**.
