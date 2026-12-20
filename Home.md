@@ -12,7 +12,7 @@ links to main, because the Wiki is a separate repository; the screenshots live i
 
 <p align="center">
   <b>Automated university exam scheduling for Student Affairs, as an offline Windows desktop app.</b><br />
-  SE302 Software Engineering · Section 1 · Team 11 · İzmir University of Economics · 2026–2027 Fall
+  SE302 Software Engineering · Section 2 · Team 11 · İzmir University of Economics · 2026–2027 Fall
 </p>
 
 <p align="center">

@@ -1,6 +1,6 @@
 # Team
 
-Exam Scheduler is the term project of **Team 11**, SE302 Principles of Software Engineering, Section 1, İzmir University of Economics, 2026–2027 Fall.
+Exam Scheduler is the term project of **Team 11**, SE302 Principles of Software Engineering, Section 2, İzmir University of Economics, 2026–2027 Fall.
 
 ## Members and roles
 
